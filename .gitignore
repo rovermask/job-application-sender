@@ -1,0 +1,18 @@
+# Virtual environment
+venv/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs
+logs/*.csv
+
+# Gmail tokens (if any)
+app/token.pickle
+
+# OS files
+.DS_Store
